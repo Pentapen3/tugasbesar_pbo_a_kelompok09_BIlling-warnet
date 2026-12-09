@@ -81,14 +81,14 @@ cp .env.example .env
 Lalu sesuaikan koneksi database di file `.env`
 
 ```env
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=warnet_billing
-DB_USERNAME=root
-DB_PASSWORD=
-```
+DDB_CONNECTION=sqlite
 
+```
+<!-- DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=laravel
+DB_USERNAME=root
+DB_PASSWORD= -->
 ### 4. Generate Application Key
 
 ```bash
