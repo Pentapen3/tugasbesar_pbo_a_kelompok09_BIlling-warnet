@@ -20,7 +20,7 @@ class CustomerService
             $customer = $this->customerRepository->findWithReservations($customerId);
 
             foreach ($customer->reservations as $reservation) {
-                $status = ReservationStatus::tryFrom((string) $reservation->status);
+                $status = ReservationStatus::tryFrom((string) $reservation->status->value);
 
                 if ($status !== null && $status->isActive()) {
                     $computer = $this->computerRepository->findOrFail((int) $reservation->computer_id);
